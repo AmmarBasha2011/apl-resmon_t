@@ -1,0 +1,20 @@
+{
+  "name": "resmon_t",
+  "package": "resmon-t",
+  "version": "1.0.0",
+  "title": "مكتبة resmon_t — مكتبة srm للغة APL للغة APL",
+  "description": "مكتبة srm للغة APL. كلمات عربية للغة APL تلف حزمة srm.",
+  "entry": "resmon_t_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "resmon-t"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "resmon_t"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-resmon_t"
+}
